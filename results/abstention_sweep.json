@@ -1,0 +1,44 @@
+[
+  {
+    "threshold": 0.2,
+    "answer_recall": 0.6251,
+    "false_abstain_rate": 0.1042,
+    "correct_abstain_rate": 0.125
+  },
+  {
+    "threshold": 0.3,
+    "answer_recall": 0.6095,
+    "false_abstain_rate": 0.1667,
+    "correct_abstain_rate": 0.5
+  },
+  {
+    "threshold": 0.35,
+    "answer_recall": 0.5643,
+    "false_abstain_rate": 0.2292,
+    "correct_abstain_rate": 0.625
+  },
+  {
+    "threshold": 0.4,
+    "answer_recall": 0.5383,
+    "false_abstain_rate": 0.2917,
+    "correct_abstain_rate": 0.75
+  },
+  {
+    "threshold": 0.45,
+    "answer_recall": 0.4827,
+    "false_abstain_rate": 0.375,
+    "correct_abstain_rate": 1.0
+  },
+  {
+    "threshold": 0.5,
+    "answer_recall": 0.4202,
+    "false_abstain_rate": 0.4792,
+    "correct_abstain_rate": 1.0
+  },
+  {
+    "threshold": 0.6,
+    "answer_recall": 0.3195,
+    "false_abstain_rate": 0.625,
+    "correct_abstain_rate": 1.0
+  }
+]

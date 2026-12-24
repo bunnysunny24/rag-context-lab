@@ -1,0 +1,11 @@
+{
+  "docs": "data/docs",
+  "qa": "data/qa.jsonl",
+  "llm": "gemini",
+  "chunkers": [
+    {"type": "heading", "max_words": 180}
+  ],
+  "retrievers": ["hybrid"],
+  "k": [3, 8],
+  "orderings": ["ranked", "edges"]
+}

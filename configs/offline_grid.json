@@ -1,0 +1,14 @@
+{
+  "docs": "data/docs",
+  "qa": "data/qa.jsonl",
+  "llm": "extractive",
+  "chunkers": [
+    {"type": "fixed", "size": 60, "overlap": 15},
+    {"type": "fixed", "size": 150, "overlap": 30},
+    {"type": "sentence", "max_sentences": 3, "overlap_sentences": 1},
+    {"type": "heading", "max_words": 180}
+  ],
+  "retrievers": ["bm25", "tfidf", "hybrid"],
+  "k": [1, 3, 5],
+  "orderings": ["ranked"]
+}

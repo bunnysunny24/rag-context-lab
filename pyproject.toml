@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-context-lab"
+version = "0.1.0"
+description = "Measure how chunking, retrieval and context engineering choices change RAG quality."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ctxlab = "ctxlab.cli:main"
+
+[tool.setuptools]
+packages = ["ctxlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
